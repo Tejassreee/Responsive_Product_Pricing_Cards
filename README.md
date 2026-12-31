@@ -63,5 +63,3 @@ Responsive-Product-Pricing-Cards/
 - Email: tejsree2004@gmail.com
 
 ---
-
-**InternCircle – Project 03: Responsive Product Pricing Cards**
