@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ink: #172033;
+  --muted: #687386;
+  --line: #e6eaf1;
+  --purple: #6558e8;
+  --purple-dark: #5144d1;
+  --bg: #f7f8fc;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 50% -10%, rgba(112, 99, 240, .13), transparent 36rem),
+    var(--bg);
+  font-family: 'DM Sans', sans-serif;
+}
+a { color: inherit; }
+.pricing-page { width: min(1160px, calc(100% - 40px)); margin: 0 auto; padding: 30px 0 48px; }
+.page-header { text-align: center; }
+.brand {
+  display: inline-flex; align-items: center; gap: 9px; text-decoration: none;
+  font-family: Manrope, sans-serif; font-weight: 800; font-size: 19px; letter-spacing: -.7px;
+}
+.brand-mark {
+  display: grid; place-items: center; width: 31px; height: 31px; border-radius: 10px;
+  color: white; background: var(--purple); font-size: 17px;
+}
+.eyebrow { margin: 48px 0 13px; color: var(--purple); font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 0; font: 800 clamp(35px, 5vw, 53px)/1.12 Manrope, sans-serif; letter-spacing: -2.5px; }
+h1 span { color: var(--purple); }
+.intro { max-width: 540px; margin: 17px auto 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.billing-wrap { margin: 28px auto 38px; }
+.billing-toggle {
+  display: inline-flex; align-items: center; gap: 4px; padding: 5px;
+  background: #eceef6; border: 1px solid #e4e7f0; border-radius: 13px;
+}
+.billing-button {
+  min-height: 41px; padding: 0 17px; border: 0; border-radius: 9px;
+  background: transparent; color: #657087; font: 700 13px 'DM Sans', sans-serif;
+  cursor: pointer; transition: background .2s ease, color .2s ease, box-shadow .2s ease;
+}
+.billing-button.active { color: var(--ink); background: white; box-shadow: 0 2px 8px rgba(31, 42, 68, .09); }
+.billing-button:focus-visible, .plan-cta:focus-visible { outline: 3px solid #a9a2ff; outline-offset: 3px; }
+.save-pill { margin-left: 5px; padding: 4px 7px; border-radius: 6px; color: #16744a; background: #ddf7e9; font-size: 10px; }
+.billing-note { margin: 10px 0 0; color: #8a93a4; font-size: 11px; }
+.pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 20px; }
+.plan-card {
+  position: relative; padding: 29px 25px 27px; border: 1px solid var(--line); border-radius: 19px;
+  background: rgba(255,255,255,.96); box-shadow: 0 8px 24px rgba(32, 42, 70, .045);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.plan-card:hover { transform: translateY(-6px); box-shadow: 0 18px 36px rgba(32, 42, 70, .12); }
+.popular-card { border: 2px solid var(--purple); box-shadow: 0 12px 30px rgba(101, 88, 232, .12); }
+.best-card { border-color: #cfe9dd; }
+.ribbon {
+  position: absolute; top: 17px; right: -1px; padding: 7px 12px 7px 15px;
+  border-radius: 6px 0 0 6px; color: white; background: var(--purple);
+  font-size: 9px; font-weight: 800; letter-spacing: 1px;
+}
+.best-ribbon { background: #17845a; }
+.plan-icon { display: grid; place-items: center; width: 39px; height: 39px; border-radius: 12px; font-size: 20px; }
+.starter-icon { color: #5d62c9; background: #eff0ff; }
+.pro-icon { color: #6558e8; background: #eeecff; }
+.team-icon { color: #16845b; background: #e5f7ef; }
+.plan-top h2 { margin: 17px 0 5px; font: 800 21px Manrope, sans-serif; letter-spacing: -.5px; }
+.plan-description { min-height: 40px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.price-line { display: flex; align-items: flex-start; gap: 3px; margin-top: 23px; font-family: Manrope, sans-serif; }
+.currency { padding-top: 8px; font-size: 18px; font-weight: 700; }
+.price { font-size: 43px; line-height: 1.15; font-weight: 800; letter-spacing: -2px; }
+.unit { margin: 3px 0 0; color: var(--muted); font-size: 12px; }
+.billing-detail { margin: 7px 0 17px; color: #9aa2b1; font-size: 10px; }
+.plan-cta {
+  display: block; width: 100%; padding: 12px 15px; border: 1px solid #dfe3ed; border-radius: 9px;
+  text-align: center; text-decoration: none; font-size: 12px; font-weight: 800;
+  transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.plan-cta:hover { transform: translateY(-2px); }
+.secondary-cta { color: #29344a; background: white; }
+.secondary-cta:hover { border-color: var(--purple); color: var(--purple); }
+.primary-cta { color: white; background: var(--purple); border-color: var(--purple); }
+.primary-cta:hover { background: var(--purple-dark); }
+.feature-heading { margin: 26px 0 13px; color: #9099a9; font-size: 9px; font-weight: 800; letter-spacing: 1.2px; }
+.features { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.features li { position: relative; padding-left: 22px; color: #4f5b70; font-size: 11px; line-height: 1.5; }
+.features li::before {
+  content: '✓'; position: absolute; left: 0; top: 0; display: grid; place-items: center;
+  width: 14px; height: 14px; border-radius: 50%; color: #16845b; background: #e6f7ef; font-size: 9px; font-weight: 800;
+}
+.page-footer { margin-top: 28px; text-align: center; color: #929bad; font-size: 11px; line-height: 1.8; }
+.page-footer p { margin: 4px 0; }
+.page-footer a { color: var(--purple); font-weight: 700; text-decoration: none; }
+
+@media (max-width: 800px) {
+  .pricing-grid { grid-template-columns: 1fr; max-width: 470px; margin: 0 auto; gap: 16px; }
+  .popular-card { order: -1; }
+  .plan-card { padding: 25px; }
+  .plan-description { min-height: 0; }
+  .eyebrow { margin-top: 38px; }
+}
+@media (max-width: 420px) {
+  .pricing-page { width: min(100% - 28px, 470px); padding-top: 22px; }
+  h1 { letter-spacing: -1.5px; }
+  .intro { font-size: 13px; }
+  .plan-card { padding: 23px 20px; }
+  .price { font-size: 39px; }
+  .billing-button { padding: 0 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+  .plan-card:hover, .plan-cta:hover { transform: none; }
+}
